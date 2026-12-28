@@ -1,3 +1,4 @@
+
 <!--
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0d1117&height=200&section=header" width="100%" />
 -->
@@ -42,30 +43,10 @@
 ### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adyllsxn&theme=dark&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adyllsxn&theme=dark&hide_border=true&background=0d1117&ring=00d9ff&fire=00d9ff&currStreakLabel=00d9ff" width="70%" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adyllsxn&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
----
-
-### Connect with me
-
-<p align="left">
-  <a href="https://www.instagram.com/_adyllsxn/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0d1117?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" />
-  </a>
-  <a href="https://www.linkedin.com/in/_adyllsxn/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Theory+without+execution+is+just+potential.;Competence+is+practice+generating+real+value.;The+most+important+thing+is+how+you+think." alt="Typing SVG" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:000000&height=100&section=footer" width="100%" />
